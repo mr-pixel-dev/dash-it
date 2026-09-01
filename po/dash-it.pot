@@ -1,0 +1,261 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-30 13:31+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: settings/aboutPage.js:46
+msgid "About"
+msgstr ""
+
+#: settings/aboutPage.js:188 settings/legalPage.js:39
+msgid "Legal"
+msgstr ""
+
+#: settings/aboutPage.js:189
+msgid "Licensing information"
+msgstr ""
+
+#: settings/aboutPage.js:217
+msgid "License"
+msgstr ""
+
+#: settings/aboutPage.js:226
+msgid "Copyright"
+msgstr ""
+
+#: settings/aboutPage.js:250
+msgid "GitHub Repository"
+msgstr ""
+
+#: settings/aboutPage.js:251
+msgid "Source code, issues and contributions"
+msgstr ""
+
+#: settings/settingsPage.js:44
+msgid "Settings"
+msgstr ""
+
+#: settings/settingsPage.js:66
+msgid "Extras"
+msgstr ""
+
+#: settings/settingsPage.js:67
+msgid "Quick access shortcuts"
+msgstr ""
+
+#: settings/settingsPage.js:73
+msgid "Show Folder"
+msgstr ""
+
+#: settings/settingsPage.js:74
+msgid "Add a user directory"
+msgstr ""
+
+#: settings/settingsPage.js:117
+msgid "Choose Folder"
+msgstr ""
+
+#: settings/settingsPage.js:170
+msgid "Desktop"
+msgstr ""
+
+#: settings/settingsPage.js:176
+msgid "Documents"
+msgstr ""
+
+#: settings/settingsPage.js:182
+msgid "Downloads"
+msgstr ""
+
+#: settings/settingsPage.js:188
+msgid "Music"
+msgstr ""
+
+#: settings/settingsPage.js:194
+msgid "Pictures"
+msgstr ""
+
+#: settings/settingsPage.js:200
+msgid "Public"
+msgstr ""
+
+#: settings/settingsPage.js:206
+msgid "Videos"
+msgstr ""
+
+#: settings/settingsPage.js:220
+msgid "Projects"
+msgstr ""
+
+#: settings/settingsPage.js:262
+msgid "Show Trash"
+msgstr ""
+
+#: settings/settingsPage.js:263
+msgid "Manage deleted items"
+msgstr ""
+
+#: settings/settingsPage.js:283
+msgid "Show Drives"
+msgstr ""
+
+#: settings/settingsPage.js:284
+msgid "Include removable and network drives"
+msgstr ""
+
+#: settings/settingsPage.js:314
+msgid "Peek"
+msgstr ""
+
+#: settings/settingsPage.js:315
+msgid "Show on the desktop"
+msgstr ""
+
+#: settings/settingsPage.js:321
+msgid "Enable Overlay"
+msgstr ""
+
+#: settings/settingsPage.js:322
+msgid "Touch the bottom screen edge to toggle the Dash"
+msgstr ""
+
+#: settings/settingsPage.js:341
+msgid "More Information"
+msgstr ""
+
+#: settings/settingsPage.js:356
+msgid ""
+"When active the GNOME Dash can be toggled from the desktop by pressing "
+"Super+D allowing keyboard interaction."
+msgstr ""
+
+#: settings/settingsPage.js:377
+msgid "Autohide"
+msgstr ""
+
+#: settings/settingsPage.js:378
+msgid "Close when the pointer leaves the overlay"
+msgstr ""
+
+#: settings/settingsPage.js:415
+msgid "Multitasking"
+msgstr ""
+
+#: settings/settingsPage.js:416
+msgid "Limit to the current workspace"
+msgstr ""
+
+#: settings/settingsPage.js:422
+msgid "Isolate Minimized Windows"
+msgstr ""
+
+#: settings/settingsPage.js:423
+msgid "Include windows from the current workspace only"
+msgstr ""
+
+#: settings/settingsPage.js:450
+msgid "Window isolation enabled"
+msgstr ""
+
+#: settings/settingsPage.js:451
+msgid "Window isolation disabled"
+msgstr ""
+
+#: settings/settingsPage.js:464
+msgid "Isolate Running Apps"
+msgstr ""
+
+#: settings/settingsPage.js:465
+msgid "Include apps from the current workspace only"
+msgstr ""
+
+#: settings/settingsPage.js:492
+msgid "App isolation enabled"
+msgstr ""
+
+#: settings/settingsPage.js:493
+msgid "App isolation disabled"
+msgstr ""
+
+#: settings/settingsPage.js:531
+msgid "Folder shortcut defaults to the home directory"
+msgstr ""
+
+#: settings/settingsPage.js:533
+msgid "Unpin from the dash to reset to the user home directory"
+msgstr ""
+
+#: dashShortcuts.js:641
+msgid "Home"
+msgstr ""
+
+#: dashShortcuts.js:688 dashShortcuts.js:832 dashShortcuts.js:1041
+msgid "New Window"
+msgstr ""
+
+#: dashShortcuts.js:716
+msgid "Unpin"
+msgstr ""
+
+#: dashShortcuts.js:721
+#, javascript-format
+msgid "%s has been unpinned from the dash."
+msgstr ""
+
+#: dashShortcuts.js:759
+msgid "Trash"
+msgstr ""
+
+#: dashShortcuts.js:860
+msgid "Empty Trash"
+msgstr ""
+
+#: dashShortcuts.js:1069
+msgid "Eject"
+msgstr ""
+
+#: dashShortcuts.js:1069
+msgid "Unmount"
+msgstr ""
+
+#: dashShortcuts.js:1081
+msgid "Drive successfully ejected."
+msgstr ""
+
+#: dashShortcuts.js:1082
+msgid "Drive successfully unmounted."
+msgstr ""
+
+#: dashShortcuts.js:1087
+msgid "Failed to eject drive."
+msgstr ""
+
+#: dashShortcuts.js:1088
+msgid "Failed to unmount drive."
+msgstr ""
+
+#: dashExtension.js:96 dashExtension.js:312
+msgid "Minimized Window"
+msgstr ""
+
+#: dashExtension.js:370
+msgid "Restore"
+msgstr ""
+
+#: dashExtension.js:376
+msgid "Close"
+msgstr ""

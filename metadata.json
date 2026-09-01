@@ -1,0 +1,16 @@
+{
+  "author": "Mr Pixel",
+  "description": "Minimize to the Dash keeping Activities Overview clear",
+  "gettext-domain": "dash-it",
+  "name": "Dash It!",
+  "settings-schema": "org.gnome.shell.extensions.dash-it",
+  "shell-version": [
+    "49",
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/mr-pixel-dev/dash-it",
+  "uuid": "dash-it@mr-pixel-dev",
+  "version": 0,
+  "version-name": "1.0"
+}

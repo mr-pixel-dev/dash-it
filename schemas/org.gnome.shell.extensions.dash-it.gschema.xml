@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="dash-it">
+  <schema id="org.gnome.shell.extensions.dash-it" path="/org/gnome/shell/extensions/dash-it/">
+    <key name="show-folder" type="b">
+      <default>false</default>
+      <summary>Show folder shortcut in Dash</summary>
+      <description>Adds a user directory shortcut icon to the Dash</description>
+    </key>
+    <key name="folder-path" type="s">
+      <default>''</default>
+      <summary>Folder shortcut path</summary>
+      <description>Path to the folder shown as a shortcut in the Dash</description>
+    </key>
+    <key name="show-trash" type="b">
+      <default>false</default>
+      <summary>Show Trash shortcut in Dash</summary>
+      <description>Adds a Trash shortcut icon to the Dash</description>
+    </key>
+    <key name="show-volumes" type="b">
+      <default>false</default>
+      <summary>Show mounted external drives in Dash</summary>
+      <description>Adds icons for mounted USB drives and external disks to the Dash</description>
+    </key>
+    <key name="peek-enabled" type="b">
+      <default>false</default>
+      <summary>Show Dash on Desktop</summary>
+      <description>Relocates the Dash to the desktop outside the Overview</description>
+    </key>
+    <key name="peek-autohide" type="b">
+      <default>false</default>
+      <summary>Autohide Dash</summary>
+      <description>Hide Dash when pointer leaves</description>
+    </key>
+    <key name="toggle-dash" type="as">
+      <default><![CDATA[['<Super>d']]]></default>
+      <summary>Toggle the Dash</summary>
+      <description>Keyboard shortcut to show or hide the Dash</description>
+    </key> 
+    <key name="isolate-minimized" type="b">
+      <default>false</default>
+      <summary>Isolate minimized windows by workspace</summary>
+      <description>Only show minimized windows from the current workspace in the Dash</description>
+    </key>
+    <key name="isolate-running" type="b">
+      <default>false</default>
+      <summary>Isolate running apps by workspace</summary>
+      <description>Only show running apps that have windows on the current workspace in the Dash</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/gnome/shell/extensions/dash-it/icons/">
+    <file preprocess="xml-stripblanks">shell-overview-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">github-logo-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">help-about-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">dialog-information-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">settings-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">dialog-warning-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">info-outline-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">check-round-outline-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">license-copyright-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">license-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">file-cabinet-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">user-trash-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">harddisk-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">overlapping-windows-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">window-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">dock-bottom-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">eye-not-looking-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">application-x-executable-symbolic.svg</file>
+  </gresource>
+</gresources>
+

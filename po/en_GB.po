@@ -1,0 +1,289 @@
+# English translations for Dash It! package.
+# Copyright (C) 2026 Mr Pixel
+# This file is distributed under the same license as the Dash It! package.
+# Automatically generated, 2026.
+# Grafikation <grafikation+dev@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dash It! 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-30 08:26+0000\n"
+"PO-Revision-Date: 2026-08-30 09:46+0100\n"
+"Last-Translator: Grafikation <grafikation+dev@gmail.com>\n"
+"Language-Team: English <grafikation+lang@gmail.com>\n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 50.0\n"
+
+#: settings/aboutPage.js:46
+msgid "About"
+msgstr "About"
+
+#: settings/aboutPage.js:188 settings/legalPage.js:39
+msgid "Legal"
+msgstr "Legal"
+
+#: settings/aboutPage.js:189
+msgid "Licensing information"
+msgstr "Licensing information"
+
+#: settings/aboutPage.js:217
+msgid "License"
+msgstr "License"
+
+#: settings/aboutPage.js:226
+msgid "Copyright"
+msgstr "Copyright"
+
+#: settings/aboutPage.js:250
+msgid "GitHub Repository"
+msgstr "GitHub Repository"
+
+#: settings/aboutPage.js:251
+msgid "Source code, issues and contributions"
+msgstr "Source code, issues and contributions"
+
+#: settings/settingsPage.js:44
+msgid "Settings"
+msgstr "Settings"
+
+#: settings/settingsPage.js:66
+msgid "Extras"
+msgstr "Extras"
+
+#: settings/settingsPage.js:67
+msgid "Quick access shortcuts"
+msgstr "Quick access shortcuts"
+
+#: settings/settingsPage.js:73
+msgid "Show Folder"
+msgstr "Show Folder"
+
+#: settings/settingsPage.js:74
+msgid "Add a user directory"
+msgstr "Add a user directory"
+
+#: settings/settingsPage.js:117
+msgid "Choose Folder"
+msgstr "Choose Folder"
+
+#: settings/settingsPage.js:170
+msgid "Desktop"
+msgstr "Desktop"
+
+#: settings/settingsPage.js:176
+msgid "Documents"
+msgstr "Documents"
+
+#: settings/settingsPage.js:182
+msgid "Downloads"
+msgstr "Downloads"
+
+#: settings/settingsPage.js:188
+msgid "Music"
+msgstr "Music"
+
+#: settings/settingsPage.js:194
+msgid "Pictures"
+msgstr "Pictures"
+
+#: settings/settingsPage.js:200
+msgid "Public"
+msgstr "Public"
+
+#: settings/settingsPage.js:206
+msgid "Videos"
+msgstr "Videos"
+
+#: settings/settingsPage.js:220
+msgid "Projects"
+msgstr "Projects"
+
+#: settings/settingsPage.js:262
+msgid "Show Trash"
+msgstr "Show Wastebasket"
+
+#: settings/settingsPage.js:263
+msgid "Manage deleted items"
+msgstr "Manage deleted items"
+
+#: settings/settingsPage.js:283
+msgid "Show Drives"
+msgstr "Show Drives"
+
+#: settings/settingsPage.js:284
+msgid "Include removable and network drives"
+msgstr "Include removable and network drives"
+
+#: settings/settingsPage.js:314
+msgid "Peek"
+msgstr "Peek"
+
+#: settings/settingsPage.js:315
+msgid "Show on the desktop"
+msgstr "Show on the desktop"
+
+#: settings/settingsPage.js:321
+msgid "Enable Overlay"
+msgstr "Enable Overlay"
+
+#: settings/settingsPage.js:322
+msgid "Touch the bottom screen edge to toggle the Dash"
+msgstr "Touch the bottom screen edge to toggle the Dash"
+
+#: settings/settingsPage.js:341
+msgid "More Information"
+msgstr "More Information"
+
+#: settings/settingsPage.js:356
+msgid ""
+"When active the GNOME Dash can be toggled from the desktop by pressing "
+"Super+D allowing keyboard interaction."
+msgstr ""
+"When active the GNOME Dash can be toggled from the desktop by pressing "
+"Super+D allowing keyboard interaction."
+
+#: settings/settingsPage.js:377
+msgid "Autohide"
+msgstr "Autohide"
+
+#: settings/settingsPage.js:378
+msgid "Close when the pointer leaves the overlay"
+msgstr "Close when the pointer leaves the overlay"
+
+#: settings/settingsPage.js:415
+msgid "Multitasking"
+msgstr "Multitasking"
+
+#: settings/settingsPage.js:416
+msgid "Limit to the current workspace"
+msgstr "Limit to the current workspace"
+
+#: settings/settingsPage.js:422
+msgid "Isolate Minimized Windows"
+msgstr "Isolate Minimised Windows"
+
+#: settings/settingsPage.js:423
+msgid "Include windows from the current workspace only"
+msgstr "Include windows from the current workspace only"
+
+#: settings/settingsPage.js:450
+msgid "Window isolation enabled"
+msgstr "Window isolation enabled"
+
+#: settings/settingsPage.js:451
+msgid "Window isolation disabled"
+msgstr "Window isolation disabled"
+
+#: settings/settingsPage.js:464
+msgid "Isolate Running Apps"
+msgstr "Isolate Running Apps"
+
+#: settings/settingsPage.js:465
+msgid "Include apps from the current workspace only"
+msgstr "Include apps from the current workspace only"
+
+#: settings/settingsPage.js:492
+msgid "App isolation enabled"
+msgstr "App isolation enabled"
+
+#: settings/settingsPage.js:493
+msgid "App isolation disabled"
+msgstr "App isolation disabled"
+
+#: settings/settingsPage.js:531
+msgid "Folder shortcut defaults to the home directory"
+msgstr "Folder shortcut defaults to the home directory"
+
+#: settings/settingsPage.js:533
+msgid "Unpin from the dash to reset to the user home directory"
+msgstr "Unpin from the dash to reset to the user home directory"
+
+#: dashShortcuts.js:641
+msgid "Home"
+msgstr "Home"
+
+#: dashShortcuts.js:688 dashShortcuts.js:832 dashShortcuts.js:1041
+msgid "New Window"
+msgstr "New Window"
+
+#: dashShortcuts.js:716
+msgid "Unpin"
+msgstr "Unpin"
+
+#: dashShortcuts.js:721
+#, javascript-format
+msgid "%s has been unpinned from the dash."
+msgstr "%s has been unpinned from the dash."
+
+#: dashShortcuts.js:759
+msgid "Trash"
+msgstr "Wastebasket"
+
+#: dashShortcuts.js:860
+msgid "Empty Trash"
+msgstr "Empty Wastebasket"
+
+#: dashShortcuts.js:1069
+msgid "Eject"
+msgstr "Eject"
+
+#: dashShortcuts.js:1069
+msgid "Unmount"
+msgstr "Unmount"
+
+#: dashShortcuts.js:1081
+msgid "Drive successfully ejected."
+msgstr "Drive successfully ejected."
+
+#: dashShortcuts.js:1082
+msgid "Drive successfully unmounted."
+msgstr "Drive successfully unmounted."
+
+#: dashShortcuts.js:1087
+msgid "Failed to eject drive."
+msgstr "Failed to eject drive."
+
+#: dashShortcuts.js:1088
+msgid "Failed to unmount drive."
+msgstr "Failed to unmount drive."
+
+#: dashExtension.js:96 dashExtension.js:312
+msgid "Minimized Window"
+msgstr "Minimised Window"
+
+#: dashExtension.js:370
+msgid "Restore"
+msgstr "Restore"
+
+#: dashExtension.js:376
+msgid "Close"
+msgstr "Close"
+
+#~ msgid "Dash"
+#~ msgstr "Dash"
+
+#~ msgid "Add the trash"
+#~ msgstr "Add the wastebasket"
+
+#~ msgid "Add a folder shortcut to the Dash"
+#~ msgstr "Add a folder shortcut to the Dash"
+
+#~ msgid "Add a trash shortcut to the Dash"
+#~ msgstr "Add a wastebasket shortcut to the Dash"
+
+#~ msgid "Dismiss when focus changes"
+#~ msgstr "Dismiss when focus changes"
+
+#~ msgid "Dash It!"
+#~ msgstr "Dash It!"
+
+#~ msgid "Minimize windows to the dash &amp; keep your overview clear"
+#~ msgstr "Minimise windows to the Dash &amp; keep your Overview clear"
+
+#~ msgid "Open"
+#~ msgstr "Open"
