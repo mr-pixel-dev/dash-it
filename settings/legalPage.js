@@ -79,20 +79,13 @@ export class LegalPage extends Adw.PreferencesPage {
     }
 
     /**
-     * Build preferences group containing the GPL v3 license text view
+     * Builds group containing the license text view wrapped in an Adw.Bin card
      *
      * @private
      * @returns {void}
      */
     _buildLicenseGroup() {
         const licenseGroup = new Adw.PreferencesGroup();
-
-        // 1. Create a container explicitly for the card styling
-        const cardBox = new Gtk.Box({
-            orientation: Gtk.Orientation.VERTICAL,
-        });
-
-        cardBox.add_css_class('card');
 
         const licenseTextView = new Gtk.TextView({
             editable: false,
@@ -133,9 +126,12 @@ export class LegalPage extends Adw.PreferencesPage {
                 -1
             );
 
-        cardBox.append(licenseTextView);
-        licenseGroup.add(cardBox);
+        const cardBin = new Adw.Bin({
+            child: licenseTextView,
+            css_classes: ['card'],
+        });
 
+        licenseGroup.add(cardBin);
         this.add(licenseGroup);
     }
 }

@@ -506,7 +506,7 @@ export class MinimizedWindowsManager {
      *
      * @param {Gio.Settings} settings - Extension settings object
      */
-    constructor(settings) {
+    constructor(settings, peekManager = null) {
         /** @private @type {Gio.Settings} Extension settings */
         this._settings = settings;
 
@@ -543,7 +543,9 @@ export class MinimizedWindowsManager {
             this._box,
             settings
         );
-
+        
+        this._peekManager = peekManager;
+        
         this._setupGlobalSignals();
         this._overrideOverview();
 
@@ -1065,23 +1067,30 @@ export class MinimizedWindowsManager {
         );
 
         // Primary separator triggers
-        this._connectSignal(this._box, 'child-added', () => {
-            this._updateSeparator();
-        });
+        this._connectSignal(this._box, 'child-added', () =>
+            this._updateSeparator()
+        );
 
-        this._connectSignal(this._box, 'child-removed', () => {
-            this._updateSeparator();
-        });
+        this._connectSignal(this._box, 'child-removed', () =>
+            this._updateSeparator()
+        );
+        
+        // Update live in overview
+        this._connectSignal(Main.overview, 'shown', () =>
+            this._updateSeparator()
+        );
+        
+        // Update when Dash Peek is enabled
+        if (this._peekManager) {
+            this._connectSignal(this._peekManager, 'showing', () =>
+                this._updateSeparator()
+            );
+        }
 
         // Handle Dash icon size changes
-        this._connectSignal(this._dash, 'icon-size-changed', () => {
-            this._onIconSizeChanged();
-        });
-
-        // Update live in overview
-        this._connectSignal(Main.overview, 'shown', () => {
-            this._updateSeparator();
-        });
+        this._connectSignal(this._dash, 'icon-size-changed', () =>
+            this._onIconSizeChanged()
+        );
 
         // Handle workspace switches — only needed when isolation is active
         this._connectSignal(global.window_manager, 'switch-workspace', () => {
@@ -1248,9 +1257,9 @@ let _manager = null;
  *
  * @param {Gio.Settings} settings - Extension settings
  */
-export function enable(settings) {
+export function enable(settings, peekManager = null) {
     if (_manager) return;
-    _manager = new MinimizedWindowsManager(settings);
+    _manager = new MinimizedWindowsManager(settings, peekManager);
 }
 
 /**

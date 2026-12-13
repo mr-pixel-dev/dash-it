@@ -1112,6 +1112,7 @@ export class DashShortcutsManager {
 
         this._volumeIcons.set(uri, icon);
         this._updateVolumeSeparator();
+        this._dash?._queueRedisplay();
     }
 
     /**
@@ -1129,6 +1130,7 @@ export class DashShortcutsManager {
         icon.destroy();
         this._volumeIcons.delete(uri);
         this._updateVolumeSeparator();
+        this._dash?._queueRedisplay();
     }
 }
 

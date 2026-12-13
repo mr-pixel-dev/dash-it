@@ -12,6 +12,7 @@
 
 import Clutter from 'gi://Clutter';
 import GLib from 'gi://GLib';
+import GObject from 'gi://GObject';
 import Meta from 'gi://Meta';
 import Shell from 'gi://Shell';
 
@@ -53,11 +54,20 @@ const MOUSE_LEFT_DASH_THRESHOLD = 20;
  *
  * Original index in controls is preserved for clean restore.
  */
-class DashPeekManager {
+class DashPeekManager extends GObject.Object {
+    static [GObject.signals] = {
+        'showing': {},
+    };
+
+    static {
+        GObject.registerClass(this);
+    }
     /**
      * @param {Gio.Settings} settings - Extension GSettings instance
      */
     constructor(settings) {
+        super();
+        
         /** @private @type {Gio.Settings} */
         this._settings = settings;
 
@@ -117,7 +127,7 @@ class DashPeekManager {
         /** @private @type {Function|null} Saved completed_minimize for restore */
         this._origCompletedMinimize = null;
 
-        this._init();
+        this._setup();
     }
 
     // ─────────────────────────────────────────────────────────────────────────
@@ -128,7 +138,7 @@ class DashPeekManager {
      * @private
      * @returns {void}
      */
-    _init() {
+    _setup() {
         this._connectSignals();
         this._enableWindowAnimations();
 
@@ -344,6 +354,7 @@ class DashPeekManager {
         if (Main.overview.visible) return;
 
         this._isPeeking = true;
+        this.emit('showing');
         this._dash.remove_all_transitions();
         this._dash.translation_y = this._dash.height + this._dash.margin_bottom;
         this._dash.reactive = true;
@@ -1048,3 +1059,9 @@ export function disable() {
     _peekManager = null;
 }
 
+/**
+ * @returns {DashPeekManager|null}
+ */
+export function getManager() {
+    return _peekManager;
+}

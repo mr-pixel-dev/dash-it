@@ -334,8 +334,8 @@ export class SettingsPage extends Adw.PreferencesPage {
                 valign: Gtk.Align.CENTER,
             })
         );
-
-        // Create info button
+        
+                // Create info button
         const infoButton = new Gtk.MenuButton({
             icon_name: 'info-outline-symbolic',
             tooltip_text: _('More Information'),
@@ -343,14 +343,7 @@ export class SettingsPage extends Adw.PreferencesPage {
         });
         infoButton.add_css_class('flat');
 
-        // Create popover content
-        const popoverBox = new Gtk.Box({
-            orientation: Gtk.Orientation.VERTICAL,
-            spacing: 6,
-            margin_start: 6,
-            margin_end: 6,
-        });
-
+        // Declare popoverLabel first
         const popoverLabel = new Gtk.Label({
             label: _(
                 'When active the GNOME Dash can be toggled from the desktop by pressing Super+D allowing keyboard interaction.'
@@ -360,10 +353,14 @@ export class SettingsPage extends Adw.PreferencesPage {
             xalign: 0,
         });
 
-        popoverBox.append(popoverLabel);
+        const popoverBin = new Adw.Bin({
+            child: popoverLabel,
+            margin_start: 6,
+            margin_end: 6,
+        });
 
         const popover = new Gtk.Popover({
-            child: popoverBox,
+            child: popoverBin,
         });
         infoButton.set_popover(popover);
 

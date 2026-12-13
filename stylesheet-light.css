@@ -1,8 +1,9 @@
 /* Common Stylings */
 .dash-peek .dash-background {
   background-color: #fafafb;
-  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
-  transition: box-shadow 200ms ease-out;
+  box-shadow: 0 2px 4px 2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e6e6eb;
+  transition: all 250ms ease-in;
 }
 
 /* Light-Style Extension Support */
@@ -15,52 +16,52 @@
 .dash-peek .dash-item-container .show-apps:focus .overview-icon,
 .dash-peek .dash-item-container .overview-tile:focus .overview-icon {
   color: #222226;
-  box-shadow: inset 0 0 0 2px st-transparentize(-st-accent-color, 0.2) !important;
+  box-shadow: inset 0 0 0 2px st-transparentize(-st-accent-color, 0.2);
   background-color: st-mix(-st-accent-color, rgba(206, 206, 206, 0.25), 5%);
 }
 
 .dash-peek .dash-item-container .show-apps:focus .overview-icon:hover,
 .dash-peek .dash-item-container .overview-tile:focus .overview-icon:hover {
-  background-color: st-mix(-st-accent-color, st-darken(#ebebed, 7%), 5%);
+  background-color: st-mix(-st-accent-color, st-darken(#fafafb, 7%), 5%);
 }
 
 .dash-peek .dash-item-container .show-apps:hover .overview-icon,
 .dash-peek .dash-item-container .overview-tile:hover .overview-icon {
   color: #222226;
-  background-color: st-darken(#ebebed, 7%);
+  background-color: st-darken(#fafafb, 7%);
 }
 
 .dash-peek .dash-item-container .show-apps:active .overview-icon,
 .dash-peek .dash-item-container .overview-tile:active .overview-icon {
   color: #222226;
-  background-color: st-darken(#ebebed, 9%);
+  background-color: st-darken(#fafafb, 9%);
 }
 
 .dash-peek .dash-item-container .show-apps:active .overview-icon:hover,
 .dash-peek .dash-item-container .overview-tile:active .overview-icon:hover {
-  background-color: st-darken(st-darken(#ebebed, 9%), 7%);
+  background-color: st-darken(st-darken(#fafafb, 9%), 7%);
 }
 
 .dash-peek .dash-item-container .show-apps:active .overview-icon:focus,
 .dash-peek .dash-item-container .overview-tile:active .overview-icon:focus {
-  background-color: st-mix(-st-accent-color, st-darken(#ebebed, 9%), 5%);
+  background-color: st-mix(-st-accent-color, st-darken(#fafafb, 9%), 5%);
 }
 
 .dash-peek .dash-item-container .show-apps:checked .overview-icon,
 .dash-peek .dash-item-container .overview-tile:checked .overview-icon {
   color: #222226;
-  background-color: st-darken(#ebebed, 8%);
+  background-color: st-darken(#fafafb, 8%);
 }
 
 .dash-peek .dash-item-container .show-apps:checked .overview-icon:hover,
 .dash-peek .dash-item-container .overview-tile:checked .overview-icon:hover {
-  background-color: st-darken(st-darken(#ebebed, 8%), 7%);
+  background-color: st-darken(st-darken(#fafafb, 8%), 7%);
 }
 
 .dash-peek .dash-item-container .show-apps:checked .overview-icon:active,
 .dash-peek .dash-item-container .overview-tile:checked .overview-icon:active,
   {
-  background-color: st-darken(st-darken(#ebebed, 8%), 9%);
+  background-color: st-darken(st-darken(#fafafb, 8%), 9%);
 }
 
 .dash-peek .dash-item-container .app-grid-running-dot {
@@ -71,6 +72,5 @@
   background-color: rgba(34, 34, 38, 0.1);
 }
 
-.dash-peek .dash-item-container .overview-tile .overview-icon StIcon {
-  icon-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-}
+
+

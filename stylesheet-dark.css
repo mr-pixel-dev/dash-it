@@ -1,5 +1,8 @@
 /* Common Stylings */
 .dash-peek .dash-background {
-  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
-  transition: box-shadow 200ms ease-out;
+  background-color: #38383b;
+  box-shadow: 0 2px 4px 2px rgba(0, 0, 0, 0.2);
+  border: 1px solid #424247;
+  transition: all 250ms ease-in;
 }
+

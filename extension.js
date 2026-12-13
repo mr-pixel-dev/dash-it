@@ -21,10 +21,10 @@ export default class DashItExtension extends Extension {
         this._resource = Gio.Resource.load(`${this.path}/resources.gresource`);
         Gio.resources_register(this._resource);
 
-        DashExtension.enable(this._settings);
-
         if (this._settings.get_boolean('peek-enabled'))
             DashPeek.enable(this._settings);
+            
+        DashExtension.enable(this._settings, DashPeek.getManager());
 
         this._peekSettingId = this._settings.connect(
             'changed::peek-enabled',

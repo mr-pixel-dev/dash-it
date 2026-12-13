@@ -69,17 +69,17 @@ export class AboutPage extends Adw.PreferencesPage {
      */
     _initStyles() {
         const css = `
-              .version-badge {
+            .version-badge {
                 padding: 2px 10px;
                 border-radius: 999px;
                 border: 1px solid transparent;
-                background: alpha(@accent_color, 0.15);
+                background: alpha(var(--accent-bg-color), 0.1);
             }
-              .version-label {
+            .version-label {
                 font-size: 11px;
-                font-weight: 600;
+                font-weight: 700;
                 font-feature-settings: "tnum";
-                color: @accent_color;
+                color: var(--accent-color);
             }
         `;
 
